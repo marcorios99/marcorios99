@@ -1,6 +1,6 @@
 # Hi, I'm Marco 👋
 
-Electronics Engineering graduate passionate about building practical software and automating processes.
+I'm an Electronics Engineering graduate interested in software development, automation, and practical technology solutions.
 
 I work mainly with Python and SQL, and I'm currently exploring Kotlin and native Android development.
 
